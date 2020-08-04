@@ -1,6 +1,6 @@
 ## Problem
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/17833c48-521a-4d7e-b099-3cd90349e873/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/17833c48-521a-4d7e-b099-3cd90349e873/Untitled.png)
+![show](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F17833c48-521a-4d7e-b099-3cd90349e873%2FUntitled.png?table=block&id=902632df-3c64-4012-b369-a3473cf0f302&width=6330&cache=v2)
 
 ### Solution
 
